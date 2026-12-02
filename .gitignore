@@ -1,0 +1,22 @@
+# Secrets / local env
+.env
+.env.*
+*.secret.md
+
+# Obsidian workspace (user-specific UI state)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+
+# Smart Connections / similar local caches
+.smart-env/
+.smart-env/**
+
+# Agent memory (never ship)
+agent-memory/
+agent-memory/**
+
+# OS junk
+.DS_Store
+Thumbs.db
